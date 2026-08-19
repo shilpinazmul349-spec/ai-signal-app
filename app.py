@@ -5,7 +5,7 @@ import streamlit as st
 st.set_page_config(
     page_title="Pro AI Signal Terminal", page_icon="⚡", layout="wide"
 )
-
+st.logo("1787152122401.png")
 # Professional Dark Theme & Styling
 st.markdown(
     """
